@@ -1,5 +1,5 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date:
+## Date:04.12.2026
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
@@ -31,10 +31,77 @@ Add a header/footer displaying copyright information.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
+```
+<html>
+    <head>
+        <h2 align="center">CLASS TIME TABLE-KAVITHA K(26018100)</h2>
 
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    </head>
+    <body>
+        <table class="table table-bordered">
+        <tr class="bg-primary">
+            <th>Day/Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+            <th>Saturday</th>
+
+        </tr>
+        <tr class="bg-success">
+            <th>8-9.30</th>
+            <td>CM</td>
+            <td>CDS</td>
+            <td>CM</td>
+            <td>PY</td>
+            <td>FREE SLOT</td>
+            <td>CALCULUS</td>
+
+        </tr>
+        <tr class="bg-success">
+            <th>9.45-11.15</th>
+            <td>PY</td>
+            <td>FREE SLOT</td>
+            <td>FWAD</td>
+
+        </tr>
+        <tr class="bg-success">
+            <th>11.30-1.00</th>
+            <td>LUNCH</td>
+
+        </tr>
+        <tr class="bg-success">
+            <th>1.15-2.45</th>
+            <td>FREE SLOT</td>
+            <td>MAT</td>
+            <td>FWAD</td>
+
+        </tr>
+        <tr class="bg-success">
+            <th>3.00-4.30</th>
+            <td>DE</td>
+            <td>PY</td>
+            <td>BEEE</td>
+            <td>FREE SLOT</td>
+            <td>DE</td>
+            <td>FREE SLOT</td>
+
+        </tr>
+    </table> <br><br><br>
+
+    </body>
+</html>
+    
+```
+
+        
 
 ## OUTPUT:
-
+![alt text](image.png)
 
 ## RESULT:
 A responsive and visually appealing CAMU Schedule web page using Bootstrap is designed successfully.
